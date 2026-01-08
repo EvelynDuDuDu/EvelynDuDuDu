@@ -7,10 +7,10 @@
 
 <!-- ===================== Badges ===================== -->
 <p>
-  <a href="https://your-website.com"><img src="https://img.shields.io/badge/Website-Visit-blue?style=flat-square&logo=google-chrome" /></a>
-  <a href="https://github.com/your-username"><img src="https://img.shields.io/badge/GitHub-Follow-black?style=flat-square&logo=github" /></a>
-  <a href="https://linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" /></a>
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail" /></a>
+  <a href="https://evelyyyynnnn.github.io/"><img src="https://img.shields.io/badge/Website-Visit-blue?style=flat-square&logo=google-chrome" /></a>
+  <a href="https://github.com/Evelyyyynnnn"><img src="https://img.shields.[io](https://evelyyyynnnn.github.io/)/badge/GitHub-Follow-black?style=flat-square&logo=github" /></a>
+  <a href="https://www.linkedin.com/in/evelyyyn-du/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" /></a>
+  <a href="mailto:wd275@cornell.edu"><img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail" /></a>
   <img src="https://img.shields.io/badge/LeetCode-1724-orange?style=flat-square&logo=leetcode" />
   <img src="https://img.shields.io/badge/Codeforces-1052-gray?style=flat-square" />
   <img src="https://komarev.com/ghpvc/?username=your-username&style=flat-square&color=blue" />
@@ -28,13 +28,18 @@ I am an upcoming summer intern as a **Quantitative Researcher**.
 
 ## 🎓 Education Zone
 
-- **M.E.N.G in Operational Research and Informational Engineering**  
+- **[M.E.N.G in Operational Research and Informational Engineering](https://www.engineering.cornell.edu/orie/)**  
   *Cornell University*
 
-- **B.S. in Data Science and Accounting**  
+- **[B.S. in Data Science and Accounting](https://mbaen.rmbs.ruc.edu.cn/)**  
   *Renmin University of China*
 
 ---
+
+<p align="center">
+  <i>&nbsp;Let's connect and chat! Open to anything under the sun.&nbsp;</i>
+</p>
+
 
 ## 💡 Skillset Zone
 
