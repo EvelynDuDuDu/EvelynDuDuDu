@@ -77,40 +77,9 @@ I am an upcoming summer intern as a **Quantitative Researcher**.
 
 ---
 
-## ⚡ Developing Zone
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=default" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact" />
-</p>
-
----
-
 ## 🧩 Coding Zone
 
 ### LeetCode Stats
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/your-leetcode-id?theme=light&font=Karma" />
-</p>
-
-### Codeforces Stats
-<p align="center">
-  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=your-codeforces-id" />
-</p>
-
----
-
-## ⭐ Star History
-
-<p align="center">
-  <img src="https://api.star-history.com/svg?repos=your-username/ProgrammingLearning&type=Date" />
-</p>
-
----
-
-<p align="center">
-  <i>Let's connect and chat! Open to anything under the sun.</i>
 </p>
