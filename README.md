@@ -8,7 +8,6 @@
 <!-- ===================== Badges ===================== -->
 <p>
   <a href="https://evelyyyynnnn.github.io/"><img src="https://img.shields.io/badge/Website-Visit-blue?style=flat-square&logo=google-chrome" /></a>
-  <a href="https://github.com/Evelyyyynnnn"><img src="https://img.shields.[io](https://evelyyyynnnn.github.io/)/badge/GitHub-Follow-black?style=flat-square&logo=github" /></a>
   <a href="https://www.linkedin.com/in/evelyyyn-du/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" /></a>
   <a href="mailto:wd275@cornell.edu"><img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail" /></a>
   <img src="https://img.shields.io/badge/LeetCode-1724-orange?style=flat-square&logo=leetcode" />
