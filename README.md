@@ -1,6 +1,6 @@
 <!-- ===================== Banner ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:1e3c72,100:2a5298&height=200&section=header&text=Hi%2C%20There!&fontSize=32&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:1e3c72,100:2a5298&height=200&section=header&text=Hi%2C%20There!&fontSize=28&fontColor=ffffff" />
 </p>
 
 ## I'm Evelyn Du 👋
